@@ -1,0 +1,7 @@
+{
+  "name": "EcoRide Marketplace",
+  "description": "A premium second-hand electric vehicle marketplace for scooters, e-bikes, and mopeds with integrated AI chat and secure checkout.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
